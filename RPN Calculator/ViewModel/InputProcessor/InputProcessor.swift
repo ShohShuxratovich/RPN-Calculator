@@ -2,7 +2,7 @@
 //  InputProcessor.swift
 //  RPN Calculator
 //
-//  Created by Uyg'un Tursunov on 27/03/25.
+//  Created by Shohjahon Sadulloyev
 //
 
 import Foundation

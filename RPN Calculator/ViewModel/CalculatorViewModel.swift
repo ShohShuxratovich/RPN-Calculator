@@ -2,7 +2,7 @@
 //  CalculatorViewModel.swift
 //  RPN Calculator
 //
-//  Created by Uyg'un Tursunov on 21/03/25.
+//  Created by Shohjahon Sadulloyev
 //
 
 import Foundation

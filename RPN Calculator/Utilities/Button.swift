@@ -2,7 +2,7 @@
 //  Button.swift
 //  RPN Calculator
 //
-//  Created by Uygun Tursunov on 13/03/25.
+//  Created by Shohjahon Sadulloyev
 //
 
 import UIKit
